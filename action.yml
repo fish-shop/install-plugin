@@ -13,7 +13,7 @@ inputs:
 runs:
   using: 'composite'
   steps:
-    - uses: fish-shop/install-plugin-manager@9ab40a2ed992f0a857ae343ae2c75fb1faf3549b # v2.3.129
+    - uses: fish-shop/install-plugin-manager@e6c9cb707e704d1411e2e16379c09f656c932269 # v2.3.130
       with:
         plugin-manager: ${{ inputs.plugin-manager }}
     - name: Install plugins
